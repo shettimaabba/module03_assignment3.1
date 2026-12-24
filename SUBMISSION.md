@@ -2,9 +2,9 @@
 Name: Shettima Abba
 Assignment number: 3.1
 GitHub repository URL: https://github.com/shetimaabba/module03_assignment3.1
-Live preview URL: https://shetimaabba.github.io/module03_assignment3.1/module-03/Assignment%203.1/
+Live preview URL: https://shettimaabba.github.io/module03_assignment3.1/
 Compulsory platform: X
-Direct social post URL: https://x.com/dev_fadawu/status/2136106983346348543?Ki=GPr7YsJT8qa6HWFBhrs&s=20)
+Direct social post URL: [paste your x.com/.../status/... link here]
 
 ## What I built
 I transformed my Module 02 "Amospikins Mentorship Program" HTML page into a
@@ -33,6 +33,6 @@ plus `cursor: not-allowed`. I also used `:first-of-type` instead of
 child, so `:first-child` would have matched the heading, not the first product.
 
 ## Evidence
-- Screenshots: module-03/Assignment 3.1/evidence/before.png, module-03/Assignment 3.1/evidence/after.png
-- Required exercise/game proof: module-03/Assignment 3.1/evidence/css-diner.png
-- Relevant report file: module-03/Assignment 3.1/ANSWERS.md
+- Screenshots: evidence/before.png, evidence/after.png
+- Required exercise/game proof: evidence/css-diner.png
+- Relevant report file: ANSWERS.md
