@@ -7,30 +7,16 @@ Compulsory platform: X
 Direct social post URL: https://x.com/dev_fadawu/status/2136111711862039018?M5=vxSSR12-W00E4EpdwWk&s=20
 
 ## What I built
-I transformed my Module 02 "Amospikins Mentorship Program" HTML page into a
-styled site using an external style.css. I added a product section with three
-products (Laptop, Keyboard, Mouse), made Laptop the featured product, and
-disabled the Mouse button ("Out of Stock"). I styled the background, headings,
-body text, navigation lists, links, image, buttons, form and spacing, and made
-the product grid responsive.
+I built a new HTML page from scratch and styled it using an external style.css file. It includes a product section with three products (Laptop, Keyboard, Mouse), with Laptop set as the featured product and the Mouse button disabled ("Out of Stock"). I styled the background, headings, body text, navigation lists, links, image, buttons, form and overall spacing, and made the product grid responsive.
 
 ## What I learned (at least three points)
-1. Specificity order: ID (1,0,0) > class (0,1,0) > element (0,0,1). I used
-   `.product.featured` to override the base `.product` border without !important.
-2. Descendant (` `) vs child (`>`) selectors: `nav ul` matches nested lists at
-   any depth, while `nav > ul` only matches the direct child.
-3. Pseudo-classes (`:hover`, `:disabled`, `:first-of-type`) style state and
-   position without adding classes. I used `button:disabled:hover` so the
-   disabled button doesn't change colour on hover.
-4. `::first-letter` is a pseudo-element (double colon) and applies to block
-   elements — I used `.product h3::first-letter`.
+1. Specificity order: ID (1,0,0) > class (0,1,0) > element (0,0,1). I used `.product.featured` to override the base `.product` border without needing `!important`.
+2. Descendant (` `) vs child (`>`) selectors: `nav ul` matches nested lists at any depth, while `nav > ul` only matches the direct child.
+3. Pseudo-classes (`:hover`, `:disabled`, `:first-of-type`) style state and position without adding classes. I used `button:disabled:hover` so the disabled button doesn't change colour on hover.
+4. `::first-letter` is a pseudo-element (double colon) and applies to block elements — I used `.product h3::first-letter`.
 
 ## Biggest problem and how I fixed it
-The disabled button still changed colour on hover because `button:hover`
-matched it. I fixed it with `button:disabled:hover` placed after the hover rule,
-plus `cursor: not-allowed`. I also used `:first-of-type` instead of
-`:first-child` on `.product` because the `<h2>` inside `.products` is the first
-child, so `:first-child` would have matched the heading, not the first product.
+The disabled button still changed colour on hover because `button:hover` matched it. I fixed it with `button:disabled:hover` placed after the hover rule, plus `cursor: not-allowed`. I also used `:first-of-type` instead of `:first-child` on `.product` because the `<h2>` inside `.products` is the first child, so `:first-child` would have matched the heading, not the first product.
 
 ## Evidence
 - Screenshots: evidence/before.png, evidence/after.png
