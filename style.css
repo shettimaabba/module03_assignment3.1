@@ -1,0 +1,225 @@
+/* ========== 1. GLOBAL / BODY ========== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  background-color: #f4f1ea;
+  color: #2b2b2b;
+}
+
+/* ========== 2. HEADINGS ========== */
+h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.5px;
+  margin: 0 0 0.5rem;
+  color: #1f3a5f;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: #1f3a5f;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+}
+
+/* First letter of every product title */
+.product h3::first-letter {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #c0392b;
+}
+
+/* ========== 3. LAYOUT / SPACING ========== */
+header,
+main,
+footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  border-bottom: 2px solid #d8d2c4;
+}
+
+footer {
+  border-top: 1px solid #d8d2c4;
+  font-size: 0.9rem;
+  color: #6b6b6b;
+  text-align: center;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+/* ========== 4. NAVIGATION / LISTS ========== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  font-weight: bold;
+}
+
+nav li:first-child a {
+  font-weight: bold;
+}
+
+nav li:last-child a {
+  font-style: italic;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1f3a5f;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #c0392b;
+}
+
+/* ========== 5. LINKS ========== */
+a {
+  color: #1f3a5f;
+}
+
+a:hover {
+  color: #c0392b;
+}
+
+/* ========== 6. IMAGES ========== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem 0;
+  border: 1px solid #d8d2c4;
+  border-radius: 6px;
+}
+
+/* ========== 7. PRODUCT SECTION ========== */
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+/* The h2 spans the full grid row */
+.products h2 {
+  grid-column: 1 / -1;
+}
+
+/* Targets ALL products */
+.product {
+  background: #ffffff;
+  border: 1px solid #d8d2c4;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* Targets product titles */
+.product h3 {
+  margin-bottom: 0.25rem;
+}
+
+/* Targets prices */
+.product .price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1f3a5f;
+  margin: 0.5rem 0;
+}
+
+/* Targets the featured product */
+.product.featured {
+  border: 2px solid #c0392b;
+  background: #fffaf5;
+}
+
+/* Targets the featured product's button */
+.product.featured button {
+  background-color: #c0392b;
+}
+
+/* Targets the disabled button */
+button:disabled {
+  background-color: #b0b0b0;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Targets first and last product items */
+.product:first-of-type {
+  transform: translateY(-4px);
+}
+
+.product:last-of-type {
+  opacity: 0.9;
+}
+
+/* ========== 8. BUTTONS ========== */
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #1f3a5f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Hovered buttons */
+button:hover {
+  background-color: #2e5a8a;
+}
+
+/* Disabled buttons must not react to hover */
+button:disabled:hover {
+  background-color: #b0b0b0;
+}
+
+/* ========== 9. FORM ========== */
+.join form {
+  background: #ffffff;
+  border: 1px solid #d8d2c4;
+  border-radius: 8px;
+  padding: 1.25rem;
+  max-width: 400px;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #b0b0b0;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+  box-sizing: border-box;
+}
+
+/* ========== 10. RESPONSIVE ========== */
+@media (max-width: 640px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
