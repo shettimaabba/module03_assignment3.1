@@ -4,7 +4,7 @@ Assignment number: 3.1
 GitHub repository URL: https://github.com/shetimaabba/module03_assignment3.1
 Live preview URL: https://shettimaabba.github.io/module03_assignment3.1/
 Compulsory platform: X
-Direct social post URL: [paste your x.com/.../status/... link here]
+Direct social post URL: https://x.com/dev_fadawu/status/2136111711862039018?M5=vxSSR12-W00E4EpdwWk&s=20
 
 ## What I built
 I transformed my Module 02 "Amospikins Mentorship Program" HTML page into a
