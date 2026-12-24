@@ -4,7 +4,7 @@ Assignment number: 3.1
 GitHub repository URL: https://github.com/shetimaabba/module03_assignment3.1
 Live preview URL: https://shettimaabba.github.io/module03_assignment3.1/
 Compulsory platform: X
-Direct social post URL: https://x.com/dev_fadawu/status/2136111711862039018?M5=vxSSR12-W00E4EpdwWk&s=20
+Direct social post URL: https://x.com/dev_fadawu/status/2136112843678482604?2N=nq4abXz56GgXO3CPWkU&s=20
 
 ## What I built
 I built a new HTML page from scratch and styled it using an external style.css file. It includes a product section with three products (Laptop, Keyboard, Mouse), with Laptop set as the featured product and the Mouse button disabled ("Out of Stock"). I styled the background, headings, body text, navigation lists, links, image, buttons, form and overall spacing, and made the product grid responsive.
